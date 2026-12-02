@@ -5,13 +5,11 @@ class Solution {
         int[] res=new int[l];
         int p1=0;
         for(int i=l-k;i<l;i++){
-            res[p1]=nums[i];
-            p1++;
+            res[p1++]=nums[i];
 
         }
         for(int i=0;i<l-k;i++){
-            res[p1]=nums[i];
-            p1++;
+            res[p1++]=nums[i];
         }
         for(int i=0;i<l;i++){
             nums[i]=res[i];
