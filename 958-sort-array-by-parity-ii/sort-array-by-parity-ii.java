@@ -1,20 +1,26 @@
 class Solution {
     public int[] sortArrayByParityII(int[] nums) {
-        int l=nums.length;
-        int[] res=new int[l];
-        int c=0;
-        int d=1;
-        for(int i:nums){
-                   if(i%2==0 ){
-                        res[c]=i;
-                        c+=2;
-                    }
-                    else {
-                        res[d]=i;
-                        d+=2;
-                    }
+        int even = 0;
+        int odd = 1;
+
+        while (even < nums.length && odd < nums.length) {
+
+            if (nums[even] % 2 == 0) {
+                even += 2;
             }
-         
-        return res;
+            else if (nums[odd] % 2 != 0) {
+                odd += 2;
+            }
+            else {
+                int temp = nums[even];
+                nums[even] = nums[odd];
+                nums[odd] = temp;
+
+                even += 2;
+                odd += 2;
+            }
+        }
+
+        return nums;
     }
 }
