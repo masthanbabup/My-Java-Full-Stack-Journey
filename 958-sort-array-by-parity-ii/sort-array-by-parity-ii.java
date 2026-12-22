@@ -4,13 +4,13 @@ class Solution {
         int[] res=new int[l];
         int c=0;
         int d=1;
-        for(int i=0;i<l;i++){
-                   if(nums[i]%2==0 ){
-                        res[c]=nums[i];
+        for(int i:nums){
+                   if(i%2==0 ){
+                        res[c]=i;
                         c+=2;
                     }
                     else {
-                        res[d]=nums[i];
+                        res[d]=i;
                         d+=2;
                     }
             }
