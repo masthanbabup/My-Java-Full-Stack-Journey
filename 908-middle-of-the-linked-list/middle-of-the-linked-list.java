@@ -18,11 +18,11 @@ class Solution {
         }
         int req=(int)((len/2)+1);
         int c=0;
-         ListNode temp1=head;
-        while(temp1!=null && c!=req-1){
-            temp1=temp1.next;
+        temp=head;
+        while(temp!=null && c!=req-1){
+            temp=temp.next;
             c++;
         }
-        return temp1;
+        return temp;
     }
 }
