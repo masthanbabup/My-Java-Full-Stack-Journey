@@ -17,11 +17,11 @@ class Solution {
             temp=temp.next;
         }
         int k2=c-k+1;
-        int cnt=0;
+        c=0; 
         temp=head;
-        while(temp!=null && cnt!=k-1){
+        while(temp!=null && c!=k-1){
             temp=temp.next;
-            cnt++;
+            c++;
         }
         ListNode temp2=head;
         int cnt2=0;
